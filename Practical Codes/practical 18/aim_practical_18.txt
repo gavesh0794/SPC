@@ -1,0 +1,2 @@
+AIM : Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, and (c) using break, continue, and goto in a loop.
+Learning outcome : Students will be able to solve loop-based problems and control loop execution flow effectively using break, continue, and goto statements.

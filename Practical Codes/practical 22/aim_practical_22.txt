@@ -1,0 +1,2 @@
+AIM : Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+Learning outcome : Students will be able to store and process datasets using 1D arrays (sum, average, min, max) and perform matrix addition using 2D arrays.

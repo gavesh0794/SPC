@@ -1,0 +1,2 @@
+AIM : Write a C program to find all duplicates in a given array of integers.
+Learning outcome : Students will be able to traverse 1D arrays with nested loops to compare elements and identify duplicate values.

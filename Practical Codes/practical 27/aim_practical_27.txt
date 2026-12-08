@@ -1,0 +1,2 @@
+AIM : Create a program to add two distances in inches and feet using the concept of structures.
+Learning outcome : Students will be able to pass and process structured measurement data in feet and inches using structures and unit-conversion logic.

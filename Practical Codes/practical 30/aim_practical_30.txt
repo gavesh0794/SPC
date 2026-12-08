@@ -1,0 +1,2 @@
+AIM : Write a menu-driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev, etc.
+Learning outcome : Students will be able to build menu-driven programs with do-while and switch-case to apply standard string manipulation functions (strlen, strcpy, strcat, strcmp, strrev) from <string.h>.

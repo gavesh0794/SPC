@@ -1,0 +1,2 @@
+AIM : Write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + (1/2)at², (iii) T = 2*a + √b + 9c, and (iv) H = √(b² + p²).
+Learning outcome : Students will be able to translate mathematical and kinematic formulas into valid C expressions respecting operator precedence and utilize <math.h> functions such as sqrt().

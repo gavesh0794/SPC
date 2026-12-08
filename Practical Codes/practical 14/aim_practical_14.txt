@@ -1,0 +1,2 @@
+AIM : Implement a program to generate the Fibonacci series.
+Learning outcome : Students will be able to generate sequential series such as the Fibonacci sequence using iterative loops and state-updating variables.

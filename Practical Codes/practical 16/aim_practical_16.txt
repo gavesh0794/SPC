@@ -1,0 +1,2 @@
+AIM : Write a program to print the following star patterns: (a) left-aligned right triangle, and (b) right-aligned right triangle.
+Learning outcome : Students will be able to use nested for loops to control row counts, leading spaces, and symbol repetition for printing left-aligned and right-aligned triangle patterns.

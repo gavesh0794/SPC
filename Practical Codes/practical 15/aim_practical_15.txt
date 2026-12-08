@@ -1,0 +1,2 @@
+AIM : Write programs using switch-case statement: (i) to check whether an input alphabet is vowel or consonant, and (ii) to check whether a number is positive, negative, or zero.
+Learning outcome : Students will be able to design multi-branch selection logic using switch-case with grouped case labels, break, and default clauses.

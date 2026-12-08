@@ -1,0 +1,2 @@
+AIM : Use the array concept to find the transpose of a matrix.
+Learning outcome : Students will be able to manipulate 2D array row and column indices to compute and display the transpose of a matrix.

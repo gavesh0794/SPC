@@ -1,0 +1,2 @@
+AIM : Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+Learning outcome : Students will be able to apply arithmetic, relational, logical, assignment, increment/decrement, and bitwise operators in C expressions and interpret their results.

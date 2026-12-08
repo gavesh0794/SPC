@@ -1,0 +1,2 @@
+AIM : Create a program to count the digits in a number and then print the reverse of the number.
+Learning outcome : Students will be able to extract individual digits using % and / operators inside a loop to count digits and construct the reverse of a number.

@@ -1,0 +1,2 @@
+AIM : Write user-defined functions for: (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+Learning outcome : Students will be able to design reusable user-defined functions using both call-by-value and call-by-reference (pointers) for tasks such as factorial, primality testing, and swapping values.

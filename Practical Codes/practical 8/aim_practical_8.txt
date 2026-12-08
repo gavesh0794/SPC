@@ -1,0 +1,2 @@
+AIM : Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+Learning outcome : Students will be able to simplify conditional selection using the ternary (? :) operator and perform explicit type casting across int, float, and char types.

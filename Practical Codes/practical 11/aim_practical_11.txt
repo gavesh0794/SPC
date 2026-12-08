@@ -1,0 +1,2 @@
+AIM : Create a program using while loop to print the sum of first n natural numbers.
+Learning outcome : Students will be able to use an entry-controlled while loop with loop counters and accumulators to perform iterative summation.

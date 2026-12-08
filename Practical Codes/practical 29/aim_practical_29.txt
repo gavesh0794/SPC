@@ -1,0 +1,2 @@
+AIM : Implement a C program to store the information of five employees using both concepts: array of structures and array within a structure.
+Learning outcome : Students will be able to combine an array of structures with arrays inside a structure to store and display multi-field employee records.

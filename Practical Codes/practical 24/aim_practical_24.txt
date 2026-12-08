@@ -1,0 +1,2 @@
+AIM : Create a program to multiply two matrices using multi-dimensional arrays.
+Learning outcome : Students will be able to implement matrix multiplication using 2D arrays and triple nested loops.

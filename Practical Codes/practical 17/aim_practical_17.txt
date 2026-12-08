@@ -1,0 +1,2 @@
+AIM : Write a program to print the 6x6 multiplication table number pattern.
+Learning outcome : Students will be able to construct formatted 2D tabular number patterns using nested loops and width-specified printf() output.

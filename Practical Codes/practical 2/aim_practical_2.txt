@@ -1,0 +1,2 @@
+AIM : Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+Learning outcome : Students will be able to write, compile, and execute a basic C program using main(), printf(), return 0, and single-line (//) as well as multi-line (/* ... */) comments.

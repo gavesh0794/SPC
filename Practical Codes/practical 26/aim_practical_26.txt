@@ -1,0 +1,2 @@
+AIM : Implement a structure for student details. Store multiple students in an array and display their information.
+Learning outcome : Students will be able to define custom struct types and manage collections of heterogeneous student records using an array of structures.

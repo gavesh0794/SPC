@@ -1,0 +1,2 @@
+AIM : Write a program to display prime numbers between intervals using a function.
+Learning outcome : Students will be able to modularize C programs using function prototypes, definitions, parameters, and return values to check and list prime numbers within an interval.

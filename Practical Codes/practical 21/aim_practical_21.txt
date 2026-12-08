@@ -1,0 +1,2 @@
+AIM : Experiment with auto, static, register, and extern variables.
+Learning outcome : Students will be able to differentiate variable lifetime, visibility, and memory behavior across auto, static, register, and extern storage classes.
